@@ -1,0 +1,76 @@
+# Unity generated directories
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Cc]rash[Rr]eports/
+/[Dd]erivedDataCache/
+SysInfo.txt
+
+# Burst, IL2CPP, cache
+/[Bb]urstCache/
+/[Ii]l2CppBuildCache/
+/[Ss]criptAssemblies/
+/[Ss]haderCache/
+/[Tt]emp[Aa]rtifacts/
+/[Bb]ee/
+/UnityLockfile
+
+# Generated build artifacts
+*.apk
+*.aab
+*.app
+*.appbundle
+*.ipa
+*.exe
+*.x86_64
+*.bundle
+*.appx
+*.appxbundle
+*.appxupload
+*.unitypackage
+*.wasm
+*.jsbundle
+
+# IDE and tooling
+.vscode/
+.vs/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.VC.opendb
+*.resharper
+*.DotSettings.user
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+*.orig
+*.swp
+*.tmp_meta
+
+# OS junk
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+desktop.ini
