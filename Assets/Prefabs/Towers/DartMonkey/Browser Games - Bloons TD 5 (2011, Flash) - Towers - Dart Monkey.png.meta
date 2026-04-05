@@ -1,0 +1,2849 @@
+fileFormatVersion: 2
+guid: 429dd3acf8dd6b103a89830c7456a214
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2287385490619607703
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_0
+  - first:
+      213: 7288732331103046270
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_1
+  - first:
+      213: -4489239301552931489
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_2
+  - first:
+      213: 8341684738890244068
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_3
+  - first:
+      213: 833464541310701073
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_4
+  - first:
+      213: 7434549850132453509
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_5
+  - first:
+      213: 931942895944917105
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_6
+  - first:
+      213: 1914346432036134909
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_7
+  - first:
+      213: 2508701006969152983
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_8
+  - first:
+      213: 5749730035838399146
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_9
+  - first:
+      213: -2545339751045855386
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_10
+  - first:
+      213: -6903459533107938620
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_11
+  - first:
+      213: 355734130406428105
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_12
+  - first:
+      213: 435249081511209649
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_13
+  - first:
+      213: 2982226604367991699
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_14
+  - first:
+      213: 3977622252313157312
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_15
+  - first:
+      213: 70423632834770207
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_16
+  - first:
+      213: -6518749418519866241
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_17
+  - first:
+      213: -7371326660559243601
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_18
+  - first:
+      213: 7246923922204451026
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_19
+  - first:
+      213: 1104157907067919113
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_20
+  - first:
+      213: 7802834681979243601
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_21
+  - first:
+      213: 2925357081058189200
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_22
+  - first:
+      213: 8308037014452416662
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_23
+  - first:
+      213: -8515175534690385427
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_24
+  - first:
+      213: 4354544958864711088
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_25
+  - first:
+      213: 7787977233598039155
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_26
+  - first:
+      213: -5984486113769412318
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_27
+  - first:
+      213: 5990265394133959652
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_28
+  - first:
+      213: 63356174350433600
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_29
+  - first:
+      213: -7077155974292799230
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_30
+  - first:
+      213: -4835172609096803877
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_31
+  - first:
+      213: 5050242707947649550
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_32
+  - first:
+      213: -7094510519275660108
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_33
+  - first:
+      213: 1955704431414369197
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_34
+  - first:
+      213: 3944389270996649102
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_35
+  - first:
+      213: -4529889858210963849
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_36
+  - first:
+      213: -19530955100972816
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_37
+  - first:
+      213: -1254169801108448888
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_38
+  - first:
+      213: -3831887939818581882
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_39
+  - first:
+      213: 3196151641775271185
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_40
+  - first:
+      213: -796502978929990481
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_41
+  - first:
+      213: -6045761311805022810
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_42
+  - first:
+      213: -8767915102490319886
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_43
+  - first:
+      213: 8104912851359394184
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_44
+  - first:
+      213: 1116167901538199925
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_45
+  - first:
+      213: 2451970059087214212
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_46
+  - first:
+      213: -6716987700657399145
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_47
+  - first:
+      213: 1651100215763379416
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_48
+  - first:
+      213: -8721795121523455979
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_49
+  - first:
+      213: -7339216127046457460
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_50
+  - first:
+      213: 8694426012285080481
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_51
+  - first:
+      213: -5457674387316404964
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_52
+  - first:
+      213: -8513447583058724989
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_53
+  - first:
+      213: 5302357999161431905
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_54
+  - first:
+      213: -1746925936641276088
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_55
+  - first:
+      213: -4914895791097738872
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_56
+  - first:
+      213: 6635104269392299286
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_57
+  - first:
+      213: -1469719421540320681
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_58
+  - first:
+      213: -6754777525031185869
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_59
+  - first:
+      213: -2999152838397547973
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_60
+  - first:
+      213: -6529134259426529155
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_61
+  - first:
+      213: 2911960160937949343
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_62
+  - first:
+      213: 193510633294374703
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_63
+  - first:
+      213: 7819591301623484314
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_64
+  - first:
+      213: -6861164810570767223
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_65
+  - first:
+      213: 1548650700835324149
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_66
+  - first:
+      213: 5911474786704516384
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_67
+  - first:
+      213: -1181063247114677694
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_68
+  - first:
+      213: 6349524711205779716
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_69
+  - first:
+      213: -5332542252150359342
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_70
+  - first:
+      213: 126161731021479275
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_71
+  - first:
+      213: 3664393084330657365
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_72
+  - first:
+      213: -4993121560921109283
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_73
+  - first:
+      213: -5836854090145499845
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_74
+  - first:
+      213: -5857714452692782194
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_75
+  - first:
+      213: 5522354612929110204
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_76
+  - first:
+      213: 4408872270118841720
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_77
+  - first:
+      213: -2167027381611229006
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_78
+  - first:
+      213: 3201832363359352354
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_79
+  - first:
+      213: 651026003200581413
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_80
+  - first:
+      213: -3643736035063854290
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_81
+  - first:
+      213: -7380030908119207350
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_82
+  - first:
+      213: 7202161097688388805
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_83
+  - first:
+      213: -2366331264920362877
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_84
+  - first:
+      213: 8257853933325683541
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_85
+  - first:
+      213: 2617356432343753713
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_86
+  - first:
+      213: 5241237702382142574
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_87
+  - first:
+      213: 5237531437045810580
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_88
+  - first:
+      213: -2824045526128308939
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_89
+  - first:
+      213: -7729069581914071796
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_90
+  - first:
+      213: 7812919303751231537
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_91
+  - first:
+      213: 457901127294697848
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_92
+  - first:
+      213: 7804004888914300178
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_93
+  - first:
+      213: -2817817911772626538
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_94
+  - first:
+      213: -3770156579875759273
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_95
+  - first:
+      213: -6149127535460911337
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_96
+  - first:
+      213: 4223713530589915372
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_97
+  - first:
+      213: -6264634934533019197
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_98
+  - first:
+      213: 6920979173396381421
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_99
+  - first:
+      213: 4104442100666189495
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_100
+  - first:
+      213: -5743926375716489552
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_101
+  - first:
+      213: 6828159943493724008
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_102
+  - first:
+      213: 5019202393354574825
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_103
+  - first:
+      213: 3166498113353202123
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_104
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1224
+        width: 42
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79aa3c01cfc6ebf10800000000000000
+      internalID: 2287385490619607703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_1
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 1219
+        width: 42
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7a4d421077c62560800000000000000
+      internalID: 7288732331103046270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_2
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1218
+        width: 42
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5df637e3a403b1c0800000000000000
+      internalID: -4489239301552931489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_3
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 1219
+        width: 42
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ef99d9e21e93c370800000000000000
+      internalID: 8341684738890244068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_4
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 1222
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e45bd959f019b00800000000000000
+      internalID: 833464541310701073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_5
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 1224
+        width: 42
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5881412e2b3dc2760800000000000000
+      internalID: 7434549850132453509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_6
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 1223
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 170eebf402deeec00800000000000000
+      internalID: 931942895944917105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_7
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 1223
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dffdc82ffef119a10800000000000000
+      internalID: 1914346432036134909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_8
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 1224
+        width: 47
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d5af003642b0d220800000000000000
+      internalID: 2508701006969152983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_9
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 1224
+        width: 46
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa2ba8411052bcf40800000000000000
+      internalID: 5749730035838399146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_10
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 1224
+        width: 45
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6670b327bf22dacd0800000000000000
+      internalID: -2545339751045855386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_11
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1176
+        width: 42
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca31d7712cf130a0800000000000000
+      internalID: -6903459533107938620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_12
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 1171
+        width: 42
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cd8b5d8e42dfe400800000000000000
+      internalID: 355734130406428105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_13
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1170
+        width: 42
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba6a4ccbb05a0600800000000000000
+      internalID: 435249081511209649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_14
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 1171
+        width: 42
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 393d211db4ff26920800000000000000
+      internalID: 2982226604367991699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_15
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 1174
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce90d73d5a533730800000000000000
+      internalID: 3977622252313157312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_16
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 1176
+        width: 42
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f15b8e2cbe13af000800000000000000
+      internalID: 70423632834770207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_17
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 1175
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f74d65111ffb885a0800000000000000
+      internalID: -6518749418519866241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_18
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 1175
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa6fff90579c3b990800000000000000
+      internalID: -7371326660559243601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_19
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 1176
+        width: 47
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d0e64159ee329460800000000000000
+      internalID: 7246923922204451026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_20
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 1176
+        width: 46
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90bd8b234c1c25f00800000000000000
+      internalID: 1104157907067919113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_21
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 1176
+        width: 45
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15c88745dcc394c60800000000000000
+      internalID: 7802834681979243601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_22
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1128
+        width: 42
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09f95a914c4f89820800000000000000
+      internalID: 2925357081058189200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_23
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 1123
+        width: 42
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 690bb3395a31c4370800000000000000
+      internalID: 8308037014452416662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_24
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1122
+        width: 42
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de1ceae67f404d980800000000000000
+      internalID: -8515175534690385427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_25
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 1123
+        width: 42
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bd599791937e6c30800000000000000
+      internalID: 4354544958864711088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_26
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 1126
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374c07f0804741c60800000000000000
+      internalID: 7787977233598039155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_27
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 1128
+        width: 42
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22924813695d2fca0800000000000000
+      internalID: -5984486113769412318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_28
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 1127
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e38baf53a2b12350800000000000000
+      internalID: 5990265394133959652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_29
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 1127
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d3c7ada1611e000800000000000000
+      internalID: 63356174350433600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_30
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 1128
+        width: 47
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2018e344324e8cd90800000000000000
+      internalID: -7077155974292799230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_31
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 1128
+        width: 46
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9161f312406ecb0800000000000000
+      internalID: -4835172609096803877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_32
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 1128
+        width: 45
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0af9bc4cf0161640800000000000000
+      internalID: 5050242707947649550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_33
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1039
+        width: 74
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc5d43654c3b8d90800000000000000
+      internalID: -7094510519275660108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_34
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 1039
+        width: 74
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab5c1091de042b10800000000000000
+      internalID: 1955704431414369197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_35
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 1039
+        width: 110
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e840e99c4294db630800000000000000
+      internalID: 3944389270996649102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_36
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 1039
+        width: 110
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ed0b1ac299221c0800000000000000
+      internalID: -4529889858210963849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_37
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 1039
+        width: 110
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f8151723bc9abff0800000000000000
+      internalID: -19530955100972816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_38
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 1039
+        width: 109
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88998e4f53b489ee0800000000000000
+      internalID: -1254169801108448888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_39
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 956
+        width: 109
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6809200983662dac0800000000000000
+      internalID: -3831887939818581882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_40
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 956
+        width: 109
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11deb48fbf20b5c20800000000000000
+      internalID: 3196151641775271185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_41
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 956
+        width: 109
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa4665eb2c042f4f0800000000000000
+      internalID: -796502978929990481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_42
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 956
+        width: 109
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6addf056e14291ca0800000000000000
+      internalID: -6045761311805022810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_43
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 956
+        width: 109
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f3284f2bab125680800000000000000
+      internalID: -8767915102490319886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_44
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 956
+        width: 109
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88966c0fb4f6a7070800000000000000
+      internalID: 8104912851359394184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_45
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 873
+        width: 74
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 579a0e0facc6d7f00800000000000000
+      internalID: 1116167901538199925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_46
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 873
+        width: 74
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48679c317c5270220800000000000000
+      internalID: 2451970059087214212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_47
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 873
+        width: 72
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79ad5ad364778c2a0800000000000000
+      internalID: -6716987700657399145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_48
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 873
+        width: 71
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d4a529f5e2e9e610800000000000000
+      internalID: 1651100215763379416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_49
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 873
+        width: 71
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5180cd90c85f5f680800000000000000
+      internalID: -8721795121523455979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_50
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 873
+        width: 71
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c87e39931ddd52a90800000000000000
+      internalID: -7339216127046457460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_51
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 790
+        width: 71
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a31b24a46ec8a870800000000000000
+      internalID: 8694426012285080481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_52
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 790
+        width: 71
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d024c8f027244b0800000000000000
+      internalID: -5457674387316404964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_53
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 790
+        width: 71
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38770e587882ad980800000000000000
+      internalID: -8513447583058724989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_54
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 790
+        width: 73
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 167d7f3d182c59940800000000000000
+      internalID: 5302357999161431905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_55
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 790
+        width: 74
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8478491cd1ca1c7e0800000000000000
+      internalID: -1746925936641276088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_56
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 677
+        width: 90
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8898e877158cacbb0800000000000000
+      internalID: -4914895791097738872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_57
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 677
+        width: 78
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6154ec0cd20a41c50800000000000000
+      internalID: 6635104269392299286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_58
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 682
+        width: 110
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75ab89719f18a9be0800000000000000
+      internalID: -1469719421540320681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_59
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 682
+        width: 110
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33259bb11a53242a0800000000000000
+      internalID: -6754777525031185869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_60
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 682
+        width: 110
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3aa538326ed066d0800000000000000
+      internalID: -2999152838397547973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_61
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 568
+        width: 109
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d707c00ebfad365a0800000000000000
+      internalID: -6529134259426529155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_62
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 568
+        width: 109
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f98bbc0965c596820800000000000000
+      internalID: 2911960160937949343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_63
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 568
+        width: 109
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f27a5cd45ec7fa200800000000000000
+      internalID: 193510633294374703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_64
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 568
+        width: 109
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9f800edbd4c48c60800000000000000
+      internalID: 7819591301623484314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_65
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 568
+        width: 109
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 984e480f4fe38c0a0800000000000000
+      internalID: -6861164810570767223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_66
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 454
+        width: 109
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f003787b99ed7510800000000000000
+      internalID: 1548650700835324149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_67
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 454
+        width: 109
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02563388ff6c90250800000000000000
+      internalID: 5911474786704516384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_68
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 454
+        width: 85
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 242d57afb350c9fe0800000000000000
+      internalID: -1181063247114677694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_69
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 454
+        width: 87
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4093cf7651b0e1850800000000000000
+      internalID: 6349524711205779716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_70
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 454
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2daf0de13110ff5b0800000000000000
+      internalID: -5332542252150359342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_71
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 340
+        width: 88
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6d98c90d6730c100800000000000000
+      internalID: 126161731021479275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_72
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 340
+        width: 83
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5564dec681a8ad230800000000000000
+      internalID: 3664393084330657365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_73
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 340
+        width: 71
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddc04f0256ed4bab0800000000000000
+      internalID: -4993121560921109283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_74
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 340
+        width: 79
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b35771741245ffea0800000000000000
+      internalID: -5836854090145499845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_75
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 340
+        width: 86
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e833393adb735bea0800000000000000
+      internalID: -5857714452692782194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_76
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 226
+        width: 86
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb02163034853ac40800000000000000
+      internalID: 5522354612929110204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_77
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 226
+        width: 87
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87de08078f57f2d30800000000000000
+      internalID: 4408872270118841720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_78
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 226
+        width: 88
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b0948ce31c2de1e0800000000000000
+      internalID: -2167027381611229006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_79
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 226
+        width: 88
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 226326802913f6c20800000000000000
+      internalID: 3201832363359352354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_80
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 226
+        width: 89
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52f105c53b8e80900800000000000000
+      internalID: 651026003200581413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_81
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 107
+        width: 90
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b8ab6a169de6dc0800000000000000
+      internalID: -3643736035063854290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_82
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 107
+        width: 90
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a42b62a7dfcd49990800000000000000
+      internalID: -7380030908119207350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_83
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 60
+        width: 42
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c49ad21c5733f360800000000000000
+      internalID: 7202161097688388805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_84
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 55
+        width: 42
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380658d704a192fd0800000000000000
+      internalID: -2366331264920362877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_85
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 54
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55b80fe766ac99270800000000000000
+      internalID: 8257853933325683541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_86
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 55
+        width: 42
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f3ee60dec7b25420800000000000000
+      internalID: 2617356432343753713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_87
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 58
+        width: 42
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e644fd9cbed9cb840800000000000000
+      internalID: 5241237702382142574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_88
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 60
+        width: 42
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4958e05a7137fa840800000000000000
+      internalID: 5237531437045810580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_89
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 59
+        width: 42
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d47917e89fec8d0800000000000000
+      internalID: -2824045526128308939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_90
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 60
+        width: 42
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d1cb56a24dcb490800000000000000
+      internalID: -7729069581914071796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_91
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 60
+        width: 47
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13862ee46b01d6c60800000000000000
+      internalID: 7812919303751231537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_92
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 60
+        width: 46
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871c6a236aaca5600800000000000000
+      internalID: 457901127294697848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_93
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 60
+        width: 45
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d062d59156d4c60800000000000000
+      internalID: 7804004888914300178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_94
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 8
+        width: 44
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6914f07e98915e8d0800000000000000
+      internalID: -2817817911772626538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_95
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 3
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75b57e4d096bdabc0800000000000000
+      internalID: -3770156579875759273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_96
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 2
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71777420619e9aaa0800000000000000
+      internalID: -6149127535460911337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_97
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 3
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8a2dfe315ad9a30800000000000000
+      internalID: 4223713530589915372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_98
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 6
+        width: 44
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c928afe7bb8f09a0800000000000000
+      internalID: -6264634934533019197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_99
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 10
+        width: 44
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deefa28a3e14c0060800000000000000
+      internalID: 6920979173396381421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_100
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 7
+        width: 44
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b6cd532858e5f830800000000000000
+      internalID: 4104442100666189495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_101
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 8
+        width: 44
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6fb67d4697940b0800000000000000
+      internalID: -5743926375716489552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_102
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 10
+        width: 47
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 867ae7d9a4f72ce50800000000000000
+      internalID: 6828159943493724008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_103
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 10
+        width: 46
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb90bfdbf9c7a540800000000000000
+      internalID: 5019202393354574825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_104
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 10
+        width: 45
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc9bc5cd149a1fb20800000000000000
+      internalID: 3166498113353202123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f5120cac5945be0d98b1c8b129f8620f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_0: 2287385490619607703
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_1: 7288732331103046270
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_10: -2545339751045855386
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_100: 4104442100666189495
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_101: -5743926375716489552
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_102: 6828159943493724008
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_103: 5019202393354574825
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_104: 3166498113353202123
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_11: -6903459533107938620
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_12: 355734130406428105
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_13: 435249081511209649
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_14: 2982226604367991699
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_15: 3977622252313157312
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_16: 70423632834770207
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_17: -6518749418519866241
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_18: -7371326660559243601
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_19: 7246923922204451026
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_2: -4489239301552931489
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_20: 1104157907067919113
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_21: 7802834681979243601
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_22: 2925357081058189200
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_23: 8308037014452416662
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_24: -8515175534690385427
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_25: 4354544958864711088
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_26: 7787977233598039155
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_27: -5984486113769412318
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_28: 5990265394133959652
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_29: 63356174350433600
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_3: 8341684738890244068
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_30: -7077155974292799230
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_31: -4835172609096803877
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_32: 5050242707947649550
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_33: -7094510519275660108
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_34: 1955704431414369197
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_35: 3944389270996649102
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_36: -4529889858210963849
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_37: -19530955100972816
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_38: -1254169801108448888
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_39: -3831887939818581882
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_4: 833464541310701073
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_40: 3196151641775271185
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_41: -796502978929990481
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_42: -6045761311805022810
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_43: -8767915102490319886
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_44: 8104912851359394184
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_45: 1116167901538199925
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_46: 2451970059087214212
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_47: -6716987700657399145
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_48: 1651100215763379416
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_49: -8721795121523455979
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_5: 7434549850132453509
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_50: -7339216127046457460
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_51: 8694426012285080481
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_52: -5457674387316404964
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_53: -8513447583058724989
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_54: 5302357999161431905
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_55: -1746925936641276088
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_56: -4914895791097738872
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_57: 6635104269392299286
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_58: -1469719421540320681
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_59: -6754777525031185869
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_6: 931942895944917105
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_60: -2999152838397547973
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_61: -6529134259426529155
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_62: 2911960160937949343
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_63: 193510633294374703
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_64: 7819591301623484314
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_65: -6861164810570767223
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_66: 1548650700835324149
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_67: 5911474786704516384
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_68: -1181063247114677694
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_69: 6349524711205779716
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_7: 1914346432036134909
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_70: -5332542252150359342
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_71: 126161731021479275
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_72: 3664393084330657365
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_73: -4993121560921109283
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_74: -5836854090145499845
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_75: -5857714452692782194
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_76: 5522354612929110204
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_77: 4408872270118841720
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_78: -2167027381611229006
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_79: 3201832363359352354
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_8: 2508701006969152983
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_80: 651026003200581413
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_81: -3643736035063854290
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_82: -7380030908119207350
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_83: 7202161097688388805
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_84: -2366331264920362877
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_85: 8257853933325683541
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_86: 2617356432343753713
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_87: 5241237702382142574
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_88: 5237531437045810580
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_89: -2824045526128308939
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_9: 5749730035838399146
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_90: -7729069581914071796
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_91: 7812919303751231537
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_92: 457901127294697848
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_93: 7804004888914300178
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_94: -2817817911772626538
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_95: -3770156579875759273
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_96: -6149127535460911337
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_97: 4223713530589915372
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_98: -6264634934533019197
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Dart Monkey_99: 6920979173396381421
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

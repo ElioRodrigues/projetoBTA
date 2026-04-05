@@ -1,0 +1,2249 @@
+fileFormatVersion: 2
+guid: 4fac3b27b49835c10ac5ebd8ec8cffc9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6166888304324975273
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_0
+  - first:
+      213: -4347888054214769202
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_1
+  - first:
+      213: -5054622267785320070
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_2
+  - first:
+      213: 140182968384519965
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_3
+  - first:
+      213: 4686136783837874215
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_4
+  - first:
+      213: 9008354796183551578
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_5
+  - first:
+      213: 5769041070682410049
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_6
+  - first:
+      213: -8921047401719270792
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_7
+  - first:
+      213: -1789671750731144584
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_8
+  - first:
+      213: 5935314969101769772
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_9
+  - first:
+      213: -4474790432322376547
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_10
+  - first:
+      213: -1685424660455887688
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_11
+  - first:
+      213: 2528526854827557244
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_12
+  - first:
+      213: -8243206867934436916
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_13
+  - first:
+      213: -3017149461798182486
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_14
+  - first:
+      213: -8244488615809268497
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_15
+  - first:
+      213: -1796984009011775585
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_16
+  - first:
+      213: -47498712198554182
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_17
+  - first:
+      213: -7183479327414061812
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_18
+  - first:
+      213: -6200922803007463655
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_19
+  - first:
+      213: 2866428129002418417
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_20
+  - first:
+      213: -6405672842485844110
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_21
+  - first:
+      213: 5373168794978770584
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_22
+  - first:
+      213: 4693443956232561430
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_23
+  - first:
+      213: 7948123287611025716
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_24
+  - first:
+      213: 6442746046795673948
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_25
+  - first:
+      213: 197938844586866292
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_26
+  - first:
+      213: -609615851103131701
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_27
+  - first:
+      213: 7035350394438506212
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_28
+  - first:
+      213: 4772817886407329204
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_29
+  - first:
+      213: -1518401990416611770
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_30
+  - first:
+      213: 1767651255433167306
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_31
+  - first:
+      213: -2680222231730313777
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_32
+  - first:
+      213: -5728765960362184136
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_33
+  - first:
+      213: 514415580561565505
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_34
+  - first:
+      213: -2320430177481834627
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_35
+  - first:
+      213: -3652532570505769973
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_36
+  - first:
+      213: 1746776522703765940
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_37
+  - first:
+      213: -6655702826695949676
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_38
+  - first:
+      213: 7477771281223275124
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_39
+  - first:
+      213: 1835982971713465728
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_40
+  - first:
+      213: -6740569931551274251
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_41
+  - first:
+      213: 7437528230716320067
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_42
+  - first:
+      213: 434941288835261360
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_43
+  - first:
+      213: -3265390745802477215
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_44
+  - first:
+      213: 7706167761651683501
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_45
+  - first:
+      213: 102513771988972471
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_46
+  - first:
+      213: -8729184288506836207
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_47
+  - first:
+      213: -3525642685151339217
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_48
+  - first:
+      213: 5997870843242597071
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_49
+  - first:
+      213: -699881226992936125
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_50
+  - first:
+      213: 9198916105002895526
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_51
+  - first:
+      213: -5822060708951916322
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_52
+  - first:
+      213: -4935709827891919430
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_53
+  - first:
+      213: 4607969758394046314
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_54
+  - first:
+      213: 142570418702489202
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_55
+  - first:
+      213: 7250974615189939314
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_56
+  - first:
+      213: 803425446643012316
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_57
+  - first:
+      213: 5420892887961528784
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_58
+  - first:
+      213: 5910370829810976413
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_59
+  - first:
+      213: 8530693381552488265
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_60
+  - first:
+      213: -3416006450021459912
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_61
+  - first:
+      213: 4754922831985234556
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_62
+  - first:
+      213: 5068475395417404323
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_63
+  - first:
+      213: -7900248608601413404
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_64
+  - first:
+      213: 4951967250876378654
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_65
+  - first:
+      213: 3651772489063005545
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_66
+  - first:
+      213: 3153396250053593911
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_67
+  - first:
+      213: -2268501685161073840
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_68
+  - first:
+      213: 2031348334427229968
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_69
+  - first:
+      213: 1758542959574304018
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_70
+  - first:
+      213: 7970941727469356198
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_71
+  - first:
+      213: 8643390914040639472
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_72
+  - first:
+      213: 1977347913718007641
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_73
+  - first:
+      213: -8143592073361200191
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_74
+  - first:
+      213: 6629151413819705744
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_75
+  - first:
+      213: 5341570124355864616
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_76
+  - first:
+      213: 8872400416352077512
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_77
+  - first:
+      213: 6500944712735841838
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_78
+  - first:
+      213: -3099307786887257231
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_79
+  - first:
+      213: 966655355405047159
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_80
+  - first:
+      213: -2617586006558468530
+    second: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_81
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 502
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 755e233c2cfca6aa0800000000000000
+      internalID: -6166888304324975273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_1
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 502
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec54d5dc9d239a3c0800000000000000
+      internalID: -4347888054214769202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_2
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 503
+        width: 49
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7960e6f3df5ad9b0800000000000000
+      internalID: -5054622267785320070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_3
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 503
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1f7e12caa702f100800000000000000
+      internalID: 140182968384519965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_4
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 504
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7284c81a390880140800000000000000
+      internalID: 4686136783837874215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_5
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 503
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ef43575fa140d70800000000000000
+      internalID: 9008354796183551578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_6
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 503
+        width: 49
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c0aa0c940cf0050800000000000000
+      internalID: 5769041070682410049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_7
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 502
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 872f91467a2123480800000000000000
+      internalID: -8921047401719270792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_8
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 502
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8726e19560fc927e0800000000000000
+      internalID: -1789671750731144584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_9
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 450
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2c9e5b84897e5250800000000000000
+      internalID: 5935314969101769772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_10
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 450
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9cab1d6fc956e1c0800000000000000
+      internalID: -4474790432322376547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_11
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 451
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bce7d9733b2c98e0800000000000000
+      internalID: -1685424660455887688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_12
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 452
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c71480b17c1271320800000000000000
+      internalID: 2528526854827557244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_13
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 452
+        width: 48
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc125ba270f3a9d80800000000000000
+      internalID: -8243206867934436916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_14
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 452
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa1224fcc8ee026d0800000000000000
+      internalID: -3017149461798182486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_15
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 451
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe4cfebf841b59d80800000000000000
+      internalID: -8244488615809268497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_16
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 450
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f97bbcb8094df07e0800000000000000
+      internalID: -1796984009011775585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_17
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 450
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abddd144c20475ff0800000000000000
+      internalID: -47498712198554182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_18
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 398
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c057f168c972f4c90800000000000000
+      internalID: -7183479327414061812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_19
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 398
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91fde178095e1f9a0800000000000000
+      internalID: -6200922803007463655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_20
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 399
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f07063423997c720800000000000000
+      internalID: 2866428129002418417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_21
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 400
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 277b34c0d7a7a17a0800000000000000
+      internalID: -6405672842485844110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_22
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 400
+        width: 48
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89e5ceefc84519a40800000000000000
+      internalID: 5373168794978770584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_23
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 400
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61322784966722140800000000000000
+      internalID: 4693443956232561430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_24
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 399
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 439a015e4086d4e60800000000000000
+      internalID: 7948123287611025716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_25
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 398
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c51fe49f46b396950800000000000000
+      internalID: 6442746046795673948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_26
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 398
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 476f9d694583fb200800000000000000
+      internalID: 197938844586866292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_27
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 349
+        width: 49
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc7ec810d953a87f0800000000000000
+      internalID: -609615851103131701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_28
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 349
+        width: 49
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e659eaa8e592a160800000000000000
+      internalID: 7035350394438506212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_29
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 350
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b580f884947c3240800000000000000
+      internalID: 4772817886407329204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_30
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 350
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 646c8fe3f6d8deae0800000000000000
+      internalID: -1518401990416611770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_31
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 351
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac10ede8375f78810800000000000000
+      internalID: 1767651255433167306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_32
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 350
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc52c96a410fdcad0800000000000000
+      internalID: -2680222231730313777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_33
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 350
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 832334b16b55f70b0800000000000000
+      internalID: -5728765960362184136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_34
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 349
+        width: 49
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1476c4abe32932700800000000000000
+      internalID: 514415580561565505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_35
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 349
+        width: 49
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7f39193c0d2ccfd0800000000000000
+      internalID: -2320430177481834627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_36
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 291
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c8574aaf89f4dc0800000000000000
+      internalID: -3652532570505769973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_37
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 291
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b100c91efbcd3810800000000000000
+      internalID: 1746776522703765940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_38
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 291
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4928934ea8132a3a0800000000000000
+      internalID: -6655702826695949676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_39
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 292
+        width: 56
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4725ee08c5166c760800000000000000
+      internalID: 7477771281223275124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_40
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 291
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08da5aa09c8ba7910800000000000000
+      internalID: 1835982971713465728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_41
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 291
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa053e3c5fa472a0800000000000000
+      internalID: -6740569931551274251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_42
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 291
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34929c62588673760800000000000000
+      internalID: 7437528230716320067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_43
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 291
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b32d2b3cc8390600800000000000000
+      internalID: 434941288835261360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_44
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 291
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 161789fda600fa2d0800000000000000
+      internalID: -3265390745802477215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_45
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 291
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da0d0dc00cec1fa60800000000000000
+      internalID: 7706167761651683501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_46
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 292
+        width: 56
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b3fcf38bb33c6100800000000000000
+      internalID: 102513771988972471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_47
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 291
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11b01a88325bbd680800000000000000
+      internalID: -8729184288506836207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_48
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 291
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2d999258a6621fc0800000000000000
+      internalID: -3525642685151339217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_49
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 233
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcac52cf0c7bc3350800000000000000
+      internalID: 5997870843242597071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_50
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 177
+        width: 54
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34b1f107bb58946f0800000000000000
+      internalID: -699881226992936125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_51
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 177
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a84155a57d19af70800000000000000
+      internalID: 9198916105002895526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_52
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 178
+        width: 53
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed0892eb1a2e33fa0800000000000000
+      internalID: -5822060708951916322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_53
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 177
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab50912ef06d08bb0800000000000000
+      internalID: -4935709827891919430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_54
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 178
+        width: 53
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a67d1d8c41cc2ff30800000000000000
+      internalID: 4607969758394046314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_55
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 177
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2769d3a5a038af100800000000000000
+      internalID: 142570418702489202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_56
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 177
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27465c5cef2a0a460800000000000000
+      internalID: 7250974615189939314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_57
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 178
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd29aaedf27562b00800000000000000
+      internalID: 803425446643012316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_58
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 177
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d963684c51ea3b40800000000000000
+      internalID: 5420892887961528784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_59
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 177
+        width: 54
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d96c6b984fad50250800000000000000
+      internalID: 5910370829810976413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_60
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 177
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f3637de6c136670800000000000000
+      internalID: 8530693381552488265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_61
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 178
+        width: 53
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83817048b38e790d0800000000000000
+      internalID: -3416006450021459912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_62
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 177
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c72dfde7f11ecf140800000000000000
+      internalID: 4754922831985234556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_63
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 120
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a379a8a487d65640800000000000000
+      internalID: 5068475395417404323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_64
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 119
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e8e90f6fbdac5290800000000000000
+      internalID: -7900248608601413404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_65
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 119
+        width: 54
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1eaadf5afbe8b440800000000000000
+      internalID: 4951967250876378654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_66
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 61
+        width: 54
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96df42b1bb3bda230800000000000000
+      internalID: 3651772489063005545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_67
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 61
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73b4e789e2d13cb20800000000000000
+      internalID: 3153396250053593911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_68
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 62
+        width: 53
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05369938cb9a480e0800000000000000
+      internalID: -2268501685161073840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_69
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 61
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01fcd903c8cc03c10800000000000000
+      internalID: 2031348334427229968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_70
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 61
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 215c0bb2189976810800000000000000
+      internalID: 1758542959574304018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_71
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 61
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a4462fe4497e9e60800000000000000
+      internalID: 7970941727469356198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_72
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 61
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ff2b3edd3e73f770800000000000000
+      internalID: 8643390914040639472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_73
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 61
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 957858a7373f07b10800000000000000
+      internalID: 1977347913718007641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_74
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 62
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb6e97e7262cfe80800000000000000
+      internalID: -8143592073361200191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_75
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 61
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 099800f861a7ffb50800000000000000
+      internalID: 6629151413819705744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_76
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 61
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 828021d2ab1112a40800000000000000
+      internalID: 5341570124355864616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_77
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 61
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c681b1bb29112b70800000000000000
+      internalID: 8872400416352077512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_78
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 61
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ed213d5cef73a50800000000000000
+      internalID: 6500944712735841838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_79
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 4
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 173abf81dfb0df4d0800000000000000
+      internalID: -3099307786887257231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_80
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 3
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77595279cef3a6d00800000000000000
+      internalID: 966655355405047159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_81
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 3
+        width: 54
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e469c0645677cabd0800000000000000
+      internalID: -2617586006558468530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_0: -6166888304324975273
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_1: -4347888054214769202
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_10: -4474790432322376547
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_11: -1685424660455887688
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_12: 2528526854827557244
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_13: -8243206867934436916
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_14: -3017149461798182486
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_15: -8244488615809268497
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_16: -1796984009011775585
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_17: -47498712198554182
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_18: -7183479327414061812
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_19: -6200922803007463655
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_2: -5054622267785320070
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_20: 2866428129002418417
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_21: -6405672842485844110
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_22: 5373168794978770584
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_23: 4693443956232561430
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_24: 7948123287611025716
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_25: 6442746046795673948
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_26: 197938844586866292
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_27: -609615851103131701
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_28: 7035350394438506212
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_29: 4772817886407329204
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_3: 140182968384519965
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_30: -1518401990416611770
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_31: 1767651255433167306
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_32: -2680222231730313777
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_33: -5728765960362184136
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_34: 514415580561565505
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_35: -2320430177481834627
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_36: -3652532570505769973
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_37: 1746776522703765940
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_38: -6655702826695949676
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_39: 7477771281223275124
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_4: 4686136783837874215
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_40: 1835982971713465728
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_41: -6740569931551274251
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_42: 7437528230716320067
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_43: 434941288835261360
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_44: -3265390745802477215
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_45: 7706167761651683501
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_46: 102513771988972471
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_47: -8729184288506836207
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_48: -3525642685151339217
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_49: 5997870843242597071
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_5: 9008354796183551578
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_50: -699881226992936125
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_51: 9198916105002895526
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_52: -5822060708951916322
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_53: -4935709827891919430
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_54: 4607969758394046314
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_55: 142570418702489202
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_56: 7250974615189939314
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_57: 803425446643012316
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_58: 5420892887961528784
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_59: 5910370829810976413
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_6: 5769041070682410049
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_60: 8530693381552488265
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_61: -3416006450021459912
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_62: 4754922831985234556
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_63: 5068475395417404323
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_64: -7900248608601413404
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_65: 4951967250876378654
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_66: 3651772489063005545
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_67: 3153396250053593911
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_68: -2268501685161073840
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_69: 2031348334427229968
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_7: -8921047401719270792
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_70: 1758542959574304018
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_71: 7970941727469356198
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_72: 8643390914040639472
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_73: 1977347913718007641
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_74: -8143592073361200191
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_75: 6629151413819705744
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_76: 5341570124355864616
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_77: 8872400416352077512
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_78: 6500944712735841838
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_79: -3099307786887257231
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_8: -1789671750731144584
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_80: 966655355405047159
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_81: -2617586006558468530
+      Browser Games - Bloons TD 5 (2011, Flash) - Towers - Tack Shooter_9: 5935314969101769772
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
