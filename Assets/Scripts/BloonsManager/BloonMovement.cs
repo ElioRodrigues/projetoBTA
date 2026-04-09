@@ -18,6 +18,11 @@ public class BloonMovement : MonoBehaviour
         }
     }
 
+    private void Start()
+    {
+        gameObject.tag = "Bloon";
+    }
+
     private void Update()
     {
         if (pathPoints == null || pathPoints.Length == 0)
@@ -45,6 +50,11 @@ public class BloonMovement : MonoBehaviour
 
     private void ReachEnd()
     {
+        if (GameManager.Instance != null)
+        {
+            GameManager.Instance.AddMoney(20); 
+            Debug.Log("Balão passou! +20 Dinheiro");
+        }
         Destroy(gameObject);
     }
 }

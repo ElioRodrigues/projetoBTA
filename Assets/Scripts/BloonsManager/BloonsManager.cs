@@ -11,14 +11,19 @@ public class BloonsManager : MonoBehaviour
 
     [Header("Controle de spawn")]
     [SerializeField] private float spawnCooldown = 0.5f;
+    [SerializeField] private int bloonCost = 10;
 
     private float lastSpawnTime = -999f;
 
     private void Update()
     {
-        if (Keyboard.current != null && Keyboard.current.spaceKey.wasPressedThisFrame)
+        // Só permite spawnar se o round estiver ativo e o jogador apertar Espaço
+        if (GameManager.Instance != null && GameManager.Instance.IsRoundActive)
         {
-            TrySpawnBloon();
+            if (Keyboard.current != null && Keyboard.current.spaceKey.wasPressedThisFrame)
+            {
+                TrySpawnBloon();
+            }
         }
     }
 
@@ -27,8 +32,16 @@ public class BloonsManager : MonoBehaviour
         if (Time.time < lastSpawnTime + spawnCooldown)
             return;
 
-        SpawnBloon();
-        lastSpawnTime = Time.time;
+        // Verifica se tem dinheiro antes de spawnar
+        if (GameManager.Instance.SpendMoney(bloonCost))
+        {
+            SpawnBloon();
+            lastSpawnTime = Time.time;
+        }
+        else
+        {
+            Debug.Log("Dinheiro insuficiente!");
+        }
     }
 
     public void SpawnBloon()
