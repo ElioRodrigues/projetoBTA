@@ -3,6 +3,8 @@ using UnityEngine;
 public class BloonMovement : MonoBehaviour
 {
     [SerializeField] private float speed = 2f;
+    [SerializeField] private int moneyReward = 20;
+    [SerializeField] private int scoreReward = 5;
 
     private Transform[] pathPoints;
     private int currentPointIndex = 0;
@@ -52,8 +54,9 @@ public class BloonMovement : MonoBehaviour
     {
         if (GameManager.Instance != null)
         {
-            GameManager.Instance.AddMoney(20); 
-            Debug.Log("Balão passou! +20 Dinheiro");
+            GameManager.Instance.AddMoney(moneyReward);
+            GameManager.Instance.AddScore(scoreReward);
+            Debug.Log($"Balão passou! +{moneyReward} dinheiro | +{scoreReward} pontos");
         }
         Destroy(gameObject);
     }

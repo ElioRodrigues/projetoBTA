@@ -1,17 +1,31 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using System.Collections.Generic;
+
+[System.Serializable]
+public class BloonSpawnOption
+{
+    public string displayName;
+    public GameObject prefab;
+    public int cost = 10;
+    public float cooldown = 0.5f;
+}
 
 public class BloonsManager : MonoBehaviour
 {
-    [Header("Prefab do balão")]
+    [Header("Prefab do balão legado")]
     [SerializeField] private GameObject bloonPrefab;
 
     [Header("Pontos do caminho em ordem")]
     [SerializeField] private Transform[] pathPoints;
 
-    [Header("Controle de spawn")]
+    [Header("Controle de spawn legado")]
     [SerializeField] private float spawnCooldown = 0.5f;
     [SerializeField] private int bloonCost = 10;
+
+    [Header("Tipos de balões")]
+    [SerializeField] private List<BloonSpawnOption> bloonTypes = new List<BloonSpawnOption>();
+    [SerializeField] private int keyboardSpawnIndex = 0;
 
     private float lastSpawnTime = -999f;
 
@@ -22,31 +36,134 @@ public class BloonsManager : MonoBehaviour
         {
             if (Keyboard.current != null && Keyboard.current.spaceKey.wasPressedThisFrame)
             {
-                TrySpawnBloon();
+                TrySpawnBloon(keyboardSpawnIndex);
             }
         }
     }
 
-    private void TrySpawnBloon()
+    public bool TrySpawnBloon(int bloonTypeIndex)
+    {
+        BloonSpawnOption option = GetBloonOption(bloonTypeIndex);
+
+        if (option == null)
+        {
+            if (bloonTypes == null || bloonTypes.Count == 0)
+                return TrySpawnLegacyBloon();
+
+            return false;
+        }
+
+        if (Time.time < lastSpawnTime + option.cooldown)
+            return false;
+
+        if (GameManager.Instance == null)
+        {
+            Debug.LogWarning("GameManager não encontrado.");
+            return false;
+        }
+
+        if (!GameManager.Instance.IsRoundActive)
+        {
+            Debug.Log("Só é possível enviar balões durante um round ativo.");
+            return false;
+        }
+
+        if (!GameManager.Instance.SpendMoney(option.cost))
+        {
+            Debug.Log("Dinheiro insuficiente!");
+            return false;
+        }
+
+        SpawnBloon(option.prefab);
+        lastSpawnTime = Time.time;
+        return true;
+    }
+
+    public void TrySpawnRedBloon()
+    {
+        TrySpawnBloon(0);
+    }
+
+    public void TrySpawnPinkBloon()
+    {
+        TrySpawnBloon(1);
+    }
+
+    public void TrySpawnGreenBloon()
+    {
+        TrySpawnBloon(2);
+    }
+
+    private bool TrySpawnLegacyBloon()
     {
         if (Time.time < lastSpawnTime + spawnCooldown)
-            return;
+            return false;
+
+        if (GameManager.Instance == null)
+        {
+            Debug.LogWarning("GameManager não encontrado.");
+            return false;
+        }
+
+        if (!GameManager.Instance.IsRoundActive)
+        {
+            Debug.Log("Só é possível enviar balões durante um round ativo.");
+            return false;
+        }
 
         // Verifica se tem dinheiro antes de spawnar
         if (GameManager.Instance.SpendMoney(bloonCost))
         {
-            SpawnBloon();
+            SpawnBloon(bloonPrefab);
             lastSpawnTime = Time.time;
+            return true;
         }
-        else
-        {
-            Debug.Log("Dinheiro insuficiente!");
-        }
+
+        Debug.Log("Dinheiro insuficiente!");
+        return false;
     }
 
     public void SpawnBloon()
     {
-        if (bloonPrefab == null)
+        BloonSpawnOption option = GetBloonOption(keyboardSpawnIndex);
+        SpawnBloon(option != null ? option.prefab : bloonPrefab);
+    }
+
+    public void SpawnBloon(int bloonTypeIndex)
+    {
+        BloonSpawnOption option = GetBloonOption(bloonTypeIndex);
+
+        if (option == null && bloonTypes != null && bloonTypes.Count > 0)
+            return;
+
+        SpawnBloon(option != null ? option.prefab : bloonPrefab);
+    }
+
+    private BloonSpawnOption GetBloonOption(int bloonTypeIndex)
+    {
+        if (bloonTypes == null || bloonTypes.Count == 0)
+            return null;
+
+        if (bloonTypeIndex < 0 || bloonTypeIndex >= bloonTypes.Count)
+        {
+            Debug.LogWarning($"Tipo de balão {bloonTypeIndex} não foi configurado.");
+            return null;
+        }
+
+        BloonSpawnOption option = bloonTypes[bloonTypeIndex];
+
+        if (option == null || option.prefab == null)
+        {
+            Debug.LogWarning($"Prefab do tipo de balão {bloonTypeIndex} não foi definido.");
+            return null;
+        }
+
+        return option;
+    }
+
+    private void SpawnBloon(GameObject prefab)
+    {
+        if (prefab == null)
         {
             Debug.LogWarning("Bloon prefab não foi definido.");
             return;
@@ -59,7 +176,7 @@ public class BloonsManager : MonoBehaviour
         }
 
         GameObject bloonInstance = Instantiate(
-            bloonPrefab,
+            prefab,
             pathPoints[0].position,
             Quaternion.identity
         );

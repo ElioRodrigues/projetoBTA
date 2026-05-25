@@ -13,7 +13,10 @@ public class TowerSpawnInfo
 [System.Serializable]
 public class RoundData
 {
-    public List<TowerSpawnInfo> towersToSpawn;
+    public float duration = 30f;
+    public int startMoneyBonus = 0;
+    public int endMoneyBonus = 0;
+    public List<TowerSpawnInfo> towersToSpawn = new List<TowerSpawnInfo>();
 }
 
 public class WaveManager : MonoBehaviour
@@ -21,10 +24,15 @@ public class WaveManager : MonoBehaviour
     public static WaveManager Instance { get; private set; }
 
     [Header("Configuração de Rounds")]
-    [SerializeField] private List<RoundData> rounds;
+    [SerializeField] private List<RoundData> rounds = new List<RoundData>();
     [SerializeField] private Transform[] towerSpawnPoints;
 
-    private List<GameObject> activeTowers = new List<GameObject>();
+    [Header("Fallback")]
+    [SerializeField] private float defaultRoundDuration = 30f;
+
+    private readonly List<GameObject> activeTowers = new List<GameObject>();
+    private readonly Dictionary<int, GameObject> towersBySpawnPoint = new Dictionary<int, GameObject>();
+    private Coroutine roundRoutine;
 
     private void Awake()
     {
@@ -40,57 +48,110 @@ public class WaveManager : MonoBehaviour
 
     public void StartRound(int roundNumber)
     {
-        // roundNumber é 1-based no GameManager, então ajustamos para 0-based
+        if (roundRoutine != null)
+        {
+            StopCoroutine(roundRoutine);
+            roundRoutine = null;
+        }
+
+        RoundData roundData = GetRoundData(roundNumber);
+        roundRoutine = StartCoroutine(RunRoundRoutine(roundNumber, roundData));
+    }
+
+    private RoundData GetRoundData(int roundNumber)
+    {
         int index = roundNumber - 1;
 
-        if (index < rounds.Count)
-        {
-            StartCoroutine(SpawnTowersRoutine(rounds[index]));
-        }
-        else
-        {
-            Debug.Log("Fim dos rounds configurados!");
+        if (rounds != null && index >= 0 && index < rounds.Count)
+            return rounds[index];
+
+        Debug.Log($"Round {roundNumber} não configurado. Usando duração padrão.");
+        return new RoundData { duration = defaultRoundDuration };
+    }
+
+    private IEnumerator RunRoundRoutine(int roundNumber, RoundData roundData)
+    {
+        if (roundData == null)
+            roundData = new RoundData { duration = defaultRoundDuration };
+
+        if (GameManager.Instance != null && roundData.startMoneyBonus > 0)
+            GameManager.Instance.AddMoney(roundData.startMoneyBonus);
+
+        Coroutine towerRoutine = StartCoroutine(SpawnTowersRoutine(roundData));
+
+        float duration = Mathf.Max(1f, roundData.duration);
+        yield return new WaitForSeconds(duration);
+
+        if (towerRoutine != null)
+            StopCoroutine(towerRoutine);
+
+        if (GameManager.Instance != null && roundData.endMoneyBonus > 0)
+            GameManager.Instance.AddMoney(roundData.endMoneyBonus);
+
+        roundRoutine = null;
+
+        if (GameManager.Instance != null)
             GameManager.Instance.EndRound();
-        }
+
+        Debug.Log($"Round {roundNumber} terminou após {duration} segundos.");
     }
 
     private IEnumerator SpawnTowersRoutine(RoundData roundData)
     {
+        if (roundData.towersToSpawn == null)
+            yield break;
+
         foreach (var info in roundData.towersToSpawn)
         {
+            if (info == null)
+                continue;
+
             if (info.delay > 0)
                 yield return new WaitForSeconds(info.delay);
 
             SpawnTower(info);
         }
-
-        // Você pode decidir quando o round acaba. 
-        // Ex: Quando o jogador envia X balões ou após X segundos.
-        // Por enquanto, vou manter o round ativo para o jogador enviar balões.
     }
 
     private void SpawnTower(TowerSpawnInfo info)
     {
-        if (info.towerPrefab == null) return;
-        if (info.spawnPointIndex < 0 || info.spawnPointIndex >= towerSpawnPoints.Length)
+        if (info.towerPrefab == null)
+            return;
+
+        if (towerSpawnPoints == null || info.spawnPointIndex < 0 || info.spawnPointIndex >= towerSpawnPoints.Length)
         {
             Debug.LogWarning($"Índice de spawn point {info.spawnPointIndex} fora do alcance.");
             return;
         }
 
+        if (towersBySpawnPoint.TryGetValue(info.spawnPointIndex, out GameObject existingTower) && existingTower != null)
+        {
+            Debug.Log($"Spawn point {info.spawnPointIndex} já possui uma torre. Spawn ignorado.");
+            return;
+        }
+
+        towersBySpawnPoint.Remove(info.spawnPointIndex);
+
         Transform spawnPoint = towerSpawnPoints[info.spawnPointIndex];
-        
+
+        if (spawnPoint == null)
+        {
+            Debug.LogWarning($"Spawn point {info.spawnPointIndex} não foi definido.");
+            return;
+        }
+
         // Garante que o spawn point está no Z=0
         Vector3 spawnPos = spawnPoint.position;
         spawnPos.z = 0;
 
         GameObject tower = Instantiate(info.towerPrefab, spawnPos, spawnPoint.rotation);
         activeTowers.Add(tower);
-        
+        towersBySpawnPoint[info.spawnPointIndex] = tower;
+
         // Garante que a torre apareça na frente do mapa (Sorting Order)
         SpriteRenderer sr = tower.GetComponent<SpriteRenderer>();
         if (sr == null) sr = tower.GetComponentInChildren<SpriteRenderer>();
-        
+
         if (sr != null)
         {
             sr.sortingOrder = 10;
@@ -99,7 +160,7 @@ public class WaveManager : MonoBehaviour
         {
             Debug.LogWarning("A torre spawnada não possui SpriteRenderer.");
         }
-        
+
         Debug.Log($"Torre {info.towerPrefab.name} criada na posição {spawnPos}");
     }
 
@@ -111,5 +172,6 @@ public class WaveManager : MonoBehaviour
             if (tower != null) Destroy(tower);
         }
         activeTowers.Clear();
+        towersBySpawnPoint.Clear();
     }
 }
