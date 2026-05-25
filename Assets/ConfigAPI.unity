@@ -272,16 +272,16 @@ MonoBehaviour:
   bloonTypes:
   - displayName: Vermelho
     prefab: {fileID: 6931424870049649554, guid: 599902d9b9adb0cf6a9bcc3a659499e8, type: 3}
-    cost: 20
-    cooldown: 1
+    cost: 10
+    cooldown: 0.5
   - displayName: Rosa
     prefab: {fileID: 8992958999136272427, guid: b984fb5dba403c5d8bac6a4c52583c60, type: 3}
-    cost: 35
-    cooldown: 1.2
+    cost: 20
+    cooldown: 1
   - displayName: Verde
     prefab: {fileID: 3820669316058009949, guid: 8a8cd3a95872e8c908b98e75b99dcc40, type: 3}
-    cost: 55
-    cooldown: 1.5
+    cost: 30
+    cooldown: 1.2
   keyboardSpawnIndex: 2
 --- !u!1 &41122704
 GameObject:
@@ -1842,119 +1842,119 @@ MonoBehaviour:
   rounds:
   - duration: 24
     startMoneyBonus: 0
-    endMoneyBonus: 25
+    endMoneyBonus: 100
     towersToSpawn:
     - towerPrefab: {fileID: 3669937819755347973, guid: f6c9bbf31fdb0d0ff9fe3eb42bb92bcb, type: 3}
       spawnPointIndex: 0
       delay: 0
   - duration: 24
     startMoneyBonus: 20
-    endMoneyBonus: 25
+    endMoneyBonus: 125
     towersToSpawn: []
   - duration: 26
     startMoneyBonus: 20
-    endMoneyBonus: 30
+    endMoneyBonus: 130
     towersToSpawn:
     - towerPrefab: {fileID: 3669937819755347973, guid: f6c9bbf31fdb0d0ff9fe3eb42bb92bcb, type: 3}
       spawnPointIndex: 2
       delay: 4
   - duration: 26
     startMoneyBonus: 25
-    endMoneyBonus: 30
+    endMoneyBonus: 170
     towersToSpawn: []
   - duration: 28
     startMoneyBonus: 25
-    endMoneyBonus: 35
+    endMoneyBonus: 200
     towersToSpawn:
     - towerPrefab: {fileID: 3669937819755347973, guid: f6c9bbf31fdb0d0ff9fe3eb42bb92bcb, type: 3}
       spawnPointIndex: 5
       delay: 4
   - duration: 28
     startMoneyBonus: 30
-    endMoneyBonus: 35
+    endMoneyBonus: 250
     towersToSpawn: []
   - duration: 30
     startMoneyBonus: 30
-    endMoneyBonus: 40
+    endMoneyBonus: 320
     towersToSpawn:
     - towerPrefab: {fileID: 3669937819755347973, guid: f6c9bbf31fdb0d0ff9fe3eb42bb92bcb, type: 3}
       spawnPointIndex: 7
       delay: 4
   - duration: 30
     startMoneyBonus: 35
-    endMoneyBonus: 40
+    endMoneyBonus: 390
     towersToSpawn: []
   - duration: 32
     startMoneyBonus: 35
-    endMoneyBonus: 45
+    endMoneyBonus: 450
     towersToSpawn:
     - towerPrefab: {fileID: 3669937819755347973, guid: f6c9bbf31fdb0d0ff9fe3eb42bb92bcb, type: 3}
       spawnPointIndex: 1
       delay: 4
   - duration: 32
     startMoneyBonus: 40
-    endMoneyBonus: 45
+    endMoneyBonus: 500
     towersToSpawn: []
   - duration: 34
     startMoneyBonus: 40
-    endMoneyBonus: 50
+    endMoneyBonus: 600
     towersToSpawn:
     - towerPrefab: {fileID: 3669937819755347973, guid: f6c9bbf31fdb0d0ff9fe3eb42bb92bcb, type: 3}
       spawnPointIndex: 4
       delay: 4
   - duration: 34
     startMoneyBonus: 45
-    endMoneyBonus: 50
+    endMoneyBonus: 600
     towersToSpawn: []
   - duration: 36
     startMoneyBonus: 45
-    endMoneyBonus: 55
+    endMoneyBonus: 600
     towersToSpawn:
     - towerPrefab: {fileID: 3669937819755347973, guid: f6c9bbf31fdb0d0ff9fe3eb42bb92bcb, type: 3}
       spawnPointIndex: 8
       delay: 4
   - duration: 36
     startMoneyBonus: 50
-    endMoneyBonus: 55
+    endMoneyBonus: 600
     towersToSpawn: []
   - duration: 38
     startMoneyBonus: 50
-    endMoneyBonus: 60
+    endMoneyBonus: 700
     towersToSpawn:
     - towerPrefab: {fileID: 3669937819755347973, guid: f6c9bbf31fdb0d0ff9fe3eb42bb92bcb, type: 3}
       spawnPointIndex: 10
       delay: 4
   - duration: 38
     startMoneyBonus: 55
-    endMoneyBonus: 60
+    endMoneyBonus: 700
     towersToSpawn:
     - towerPrefab: {fileID: 3669937819755347973, guid: f6c9bbf31fdb0d0ff9fe3eb42bb92bcb, type: 3}
       spawnPointIndex: 3
       delay: 4
   - duration: 40
     startMoneyBonus: 55
-    endMoneyBonus: 65
+    endMoneyBonus: 800
     towersToSpawn:
     - towerPrefab: {fileID: 3669937819755347973, guid: f6c9bbf31fdb0d0ff9fe3eb42bb92bcb, type: 3}
       spawnPointIndex: 6
       delay: 4
   - duration: 40
     startMoneyBonus: 60
-    endMoneyBonus: 65
+    endMoneyBonus: 800
     towersToSpawn:
     - towerPrefab: {fileID: 3669937819755347973, guid: f6c9bbf31fdb0d0ff9fe3eb42bb92bcb, type: 3}
       spawnPointIndex: 11
       delay: 4
   - duration: 42
     startMoneyBonus: 65
-    endMoneyBonus: 70
+    endMoneyBonus: 900
     towersToSpawn:
     - towerPrefab: {fileID: 3669937819755347973, guid: f6c9bbf31fdb0d0ff9fe3eb42bb92bcb, type: 3}
       spawnPointIndex: 9
       delay: 4
   - duration: 45
     startMoneyBonus: 70
-    endMoneyBonus: 80
+    endMoneyBonus: 1100
     towersToSpawn: []
   towerSpawnPoints:
   - {fileID: 438474145}
@@ -2792,7 +2792,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eceb20e439f76f09e9e95ab436ba8f45, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
-  startMoney: 80
+  startMoney: 100
   targetScore: 100
   maxRounds: 20
   CurrentRound: 0
