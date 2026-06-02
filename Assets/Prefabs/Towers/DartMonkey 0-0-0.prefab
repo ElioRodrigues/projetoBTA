@@ -108,7 +108,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TowerShooting
   projectilePrefab: {fileID: 5382793464838427269, guid: e6af28a34bff51714ab09f5808ef81c4, type: 3}
   shootPoint: {fileID: 8202470282675868035}
-  fireRate: 1
+  fireRate: 0.8
 --- !u!114 &7889168149883890790
 MonoBehaviour:
   m_ObjectHideFlags: 0

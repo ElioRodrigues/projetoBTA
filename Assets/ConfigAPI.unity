@@ -273,15 +273,15 @@ MonoBehaviour:
   - displayName: Vermelho
     prefab: {fileID: 6931424870049649554, guid: 599902d9b9adb0cf6a9bcc3a659499e8, type: 3}
     cost: 10
-    cooldown: 0.5
+    cooldown: 0.8
   - displayName: Rosa
     prefab: {fileID: 8992958999136272427, guid: b984fb5dba403c5d8bac6a4c52583c60, type: 3}
     cost: 20
-    cooldown: 1
+    cooldown: 1.2
   - displayName: Verde
     prefab: {fileID: 3820669316058009949, guid: 8a8cd3a95872e8c908b98e75b99dcc40, type: 3}
     cost: 30
-    cooldown: 1.2
+    cooldown: 1.3
   keyboardSpawnIndex: 2
 --- !u!1 &41122704
 GameObject:
@@ -865,7 +865,7 @@ RectTransform:
   m_GameObject: {fileID: 247039239}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.7, y: 0.7, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 358131201}
@@ -873,7 +873,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -85, y: -140}
+  m_AnchoredPosition: {x: -79, y: -110}
   m_SizeDelta: {x: 90, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &262015656
@@ -1048,7 +1048,7 @@ RectTransform:
   m_GameObject: {fileID: 304394223}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.7, y: 0.7, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1109160718}
@@ -1056,7 +1056,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -272, y: -140}
+  m_AnchoredPosition: {x: -212, y: -110}
   m_SizeDelta: {x: 90, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &308192839
@@ -1842,36 +1842,36 @@ MonoBehaviour:
   rounds:
   - duration: 24
     startMoneyBonus: 0
-    endMoneyBonus: 100
+    endMoneyBonus: 150
     towersToSpawn:
     - towerPrefab: {fileID: 3669937819755347973, guid: f6c9bbf31fdb0d0ff9fe3eb42bb92bcb, type: 3}
       spawnPointIndex: 0
       delay: 0
   - duration: 24
     startMoneyBonus: 20
-    endMoneyBonus: 125
+    endMoneyBonus: 200
     towersToSpawn: []
   - duration: 26
     startMoneyBonus: 20
-    endMoneyBonus: 130
+    endMoneyBonus: 300
     towersToSpawn:
     - towerPrefab: {fileID: 3669937819755347973, guid: f6c9bbf31fdb0d0ff9fe3eb42bb92bcb, type: 3}
       spawnPointIndex: 2
       delay: 4
   - duration: 26
     startMoneyBonus: 25
-    endMoneyBonus: 170
+    endMoneyBonus: 320
     towersToSpawn: []
   - duration: 28
     startMoneyBonus: 25
-    endMoneyBonus: 200
+    endMoneyBonus: 360
     towersToSpawn:
     - towerPrefab: {fileID: 3669937819755347973, guid: f6c9bbf31fdb0d0ff9fe3eb42bb92bcb, type: 3}
       spawnPointIndex: 5
       delay: 4
   - duration: 28
     startMoneyBonus: 30
-    endMoneyBonus: 250
+    endMoneyBonus: 360
     towersToSpawn: []
   - duration: 30
     startMoneyBonus: 30
@@ -1919,43 +1919,43 @@ MonoBehaviour:
     towersToSpawn: []
   - duration: 38
     startMoneyBonus: 50
-    endMoneyBonus: 700
+    endMoneyBonus: 1000
     towersToSpawn:
     - towerPrefab: {fileID: 3669937819755347973, guid: f6c9bbf31fdb0d0ff9fe3eb42bb92bcb, type: 3}
       spawnPointIndex: 10
       delay: 4
   - duration: 38
     startMoneyBonus: 55
-    endMoneyBonus: 700
+    endMoneyBonus: 1200
     towersToSpawn:
     - towerPrefab: {fileID: 3669937819755347973, guid: f6c9bbf31fdb0d0ff9fe3eb42bb92bcb, type: 3}
       spawnPointIndex: 3
       delay: 4
   - duration: 40
     startMoneyBonus: 55
-    endMoneyBonus: 800
+    endMoneyBonus: 1500
     towersToSpawn:
     - towerPrefab: {fileID: 3669937819755347973, guid: f6c9bbf31fdb0d0ff9fe3eb42bb92bcb, type: 3}
       spawnPointIndex: 6
       delay: 4
   - duration: 40
     startMoneyBonus: 60
-    endMoneyBonus: 800
-    towersToSpawn:
-    - towerPrefab: {fileID: 3669937819755347973, guid: f6c9bbf31fdb0d0ff9fe3eb42bb92bcb, type: 3}
-      spawnPointIndex: 11
-      delay: 4
+    endMoneyBonus: 2000
+    towersToSpawn: []
   - duration: 42
     startMoneyBonus: 65
-    endMoneyBonus: 900
-    towersToSpawn:
-    - towerPrefab: {fileID: 3669937819755347973, guid: f6c9bbf31fdb0d0ff9fe3eb42bb92bcb, type: 3}
-      spawnPointIndex: 9
-      delay: 4
+    endMoneyBonus: 2000
+    towersToSpawn: []
   - duration: 45
     startMoneyBonus: 70
-    endMoneyBonus: 1100
-    towersToSpawn: []
+    endMoneyBonus: 2500
+    towersToSpawn:
+    - towerPrefab: {fileID: 0}
+      spawnPointIndex: 0
+      delay: 0
+    - towerPrefab: {fileID: 0}
+      spawnPointIndex: 0
+      delay: 0
   towerSpawnPoints:
   - {fileID: 438474145}
   - {fileID: 1332087765}
@@ -5271,14 +5271,14 @@ RectTransform:
   m_GameObject: {fileID: 1193806369}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.7, y: 0.7, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1401675114}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -211, y: 148}
+  m_AnchoredPosition: {x: -168, y: 110}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1193806371
@@ -5682,7 +5682,7 @@ RectTransform:
   m_GameObject: {fileID: 1309472667}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.7, y: 0.7, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1350011228}
@@ -5690,7 +5690,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -177, y: -140}
+  m_AnchoredPosition: {x: -145, y: -110}
   m_SizeDelta: {x: 90, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1332087764
@@ -5980,7 +5980,7 @@ RectTransform:
   m_GameObject: {fileID: 1401675113}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 4, y: 4, z: 4}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1803941118}
@@ -5993,7 +5993,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 0, y: 176}
+  m_AnchoredPosition: {x: 39, y: 534}
   m_SizeDelta: {x: 400, y: 250}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1401675115
@@ -6577,7 +6577,7 @@ RectTransform:
   m_GameObject: {fileID: 1803941114}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.7, y: 0.7, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 122979713}
@@ -6585,7 +6585,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 462, y: -14}
+  m_AnchoredPosition: {x: 378, y: 17}
   m_SizeDelta: {x: 80, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1807356459
@@ -6696,14 +6696,14 @@ RectTransform:
   m_GameObject: {fileID: 1854040185}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.7, y: 0.7, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1401675114}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 279, y: 146}
+  m_AnchoredPosition: {x: 139, y: 107}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1854040187
